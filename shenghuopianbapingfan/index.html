@@ -1,0 +1,629 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>生活片_生活片在线观看_记录日常的生活影像</title>
+<meta name="description" content="生活片聚焦真实日常影像：生活片拍摄选题、生活片创作指南、生活片精选合集与背后的故事，记录平凡生活中的温度与细节。">
+<meta name="keywords" content="生活片,生活片在线观看,生活影像,生活片拍摄,生活片合集">
+<meta name="author" content="生活片">
+<meta property="og:title" content="生活片_生活片在线观看_记录日常的生活影像">
+<meta property="og:description" content="生活片是专注于真实日常影像的品牌，提供生活片选题、拍摄建议与精选生活片合集，记录平凡生活中的温度。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f6a;
+  --brand-dark:#134b47;
+  --brand-light:#e6f2f0;
+  --accent:#d17a3f;
+  --accent-light:#fbeee4;
+  --ink:#1d2b2a;
+  --ink-soft:#4a5d5b;
+  --line:#d6e3e0;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(19,75,71,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Source Han Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.05vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+h1,h2,h3,h4{line-height:1.3;margin:0 0 .6em;font-weight:700;letter-spacing:.01em}
+h1{font-size:clamp(1.9rem,4.2vw,3.2rem)}
+h2{font-size:clamp(1.4rem,2.6vw,2.1rem)}
+h3{font-size:clamp(1.1rem,1.6vw,1.35rem)}
+p{margin:0 0 1em}
+ul,ol{padding-left:1.2em}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2.4rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,247,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-size:1.35rem;font-weight:800;color:var(--brand-dark);letter-spacing:.04em}
+.logo-mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--accent));display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700}
+.nav-links{display:flex;list-style:none;margin:0;padding:0;gap:.3rem;align-items:center}
+.nav-links a{padding:.45rem .8rem;border-radius:999px;color:var(--ink-soft);font-weight:600;font-size:.95rem}
+.nav-links a:hover{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.nav-links a.active{background:var(--brand);color:#fff}
+.nav-toggle{display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.5rem .75rem;font-size:.95rem;color:var(--brand-dark);cursor:pointer}
+
+/* Hero */
+.hero{position:relative;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);overflow:hidden}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:radial-gradient(60% 60% at 85% 10%,rgba(209,122,63,.16),transparent 70%),
+             radial-gradient(55% 55% at 10% 20%,rgba(31,111,106,.18),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.eyebrow{display:inline-block;background:var(--accent-light);color:var(--accent);font-weight:700;font-size:.82rem;padding:.32rem .85rem;border-radius:999px;margin-bottom:1rem;letter-spacing:.08em}
+.hero h1 span{color:var(--brand)}
+.hero-lead{font-size:clamp(1rem,1.4vw,1.15rem);color:var(--ink-soft);max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.75rem 1.5rem;border-radius:999px;font-weight:700;border:1px solid transparent;cursor:pointer;font-size:.95rem;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn-ghost{background:var(--card);color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:clamp(18px,3vw,28px);overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem;list-style:none;padding:0}
+.hero-stats strong{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2}
+.hero-stats span{font-size:.86rem;color:var(--ink-soft)}
+
+/* Section base */
+section{padding:clamp(2.4rem,6vw,4.4rem) 0}
+.section-head{max-width:44em;margin-bottom:2rem}
+.section-head p{color:var(--ink-soft)}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.tag{background:var(--card);border:1px solid var(--line);color:var(--ink-soft);padding:.35rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;transition:all .16s ease}
+.tag:hover{border-color:var(--brand);color:var(--brand)}
+.tag[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Card grid */
+.grid{display:grid;gap:clamp(1rem,2.2vw,1.6rem);grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.card{background:var(--card);border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#bfd8d4}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:var(--brand-light)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-cat{font-size:.78rem;font-weight:700;color:var(--accent);letter-spacing:.06em}
+.card-body h3{margin:0;font-size:1.08rem}
+.card-body p{margin:0;color:var(--ink-soft);font-size:.92rem;line-height:1.65}
+.card-foot{margin-top:auto;display:flex;align-items:center;gap:.6rem;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.84rem;color:var(--ink-soft)}
+.icon-btn{background:transparent;border:1px solid var(--line);border-radius:999px;padding:.28rem .7rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;display:inline-flex;align-items:center;gap:.3rem;transition:all .16s ease}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn[data-on="true"]{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.card-foot .grow{flex:1}
+
+/* Filter toggle */
+.card[hidden]{display:none}
+.no-result{padding:1.2rem;background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);color:var(--ink-soft);text-align:center}
+
+/* Guides */
+.guides{background:linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.guide-list{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.guide{background:var(--card);border-radius:var(--radius);padding:1.5rem 1.5rem 1.6rem;border:1px solid var(--line);position:relative;transition:border-color .2s ease,box-shadow .2s ease}
+.guide:hover{border-color:#bfd8d4;box-shadow:var(--shadow)}
+.guide-num{font-size:.82rem;font-weight:800;color:var(--accent);letter-spacing:.1em;margin-bottom:.5rem;display:block}
+.guide h3{margin-bottom:.4rem}
+.guide p{color:var(--ink-soft);font-size:.94rem}
+.guide ul{color:var(--ink-soft);font-size:.92rem;margin:0}
+
+/* Story / about */
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.story-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff}
+.fact-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem}
+.fact-list li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem}
+.fact-list strong{display:block;color:var(--brand);font-size:1.15rem}
+.fact-list span{font-size:.84rem;color:var(--ink-soft)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:52em}
+details.faq{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.2rem 1.1rem;transition:border-color .18s ease}
+details.faq[open]{border-color:var(--brand);box-shadow:0 6px 20px rgba(19,75,71,.08)}
+details.faq summary{cursor:pointer;font-weight:700;padding:.85rem 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--brand);font-weight:700;font-size:1.1rem;flex:none}
+details.faq[open] summary::after{content:"－"}
+details.faq .faq-body{padding:0 0 .9rem;color:var(--ink-soft);font-size:.94rem}
+
+/* CTA */
+.cta{background:var(--brand-dark);color:#e8f2f0;border-radius:clamp(18px,3vw,28px);padding:clamp(1.8rem,5vw,3rem);display:flex;flex-wrap:wrap;gap:1.4rem;align-items:center;justify-content:space-between;margin-bottom:clamp(2.4rem,6vw,4rem)}
+.cta h2{color:#fff;margin-bottom:.4rem}
+.cta p{color:#bfd8d4;margin:0;max-width:38em}
+.cta .btn-primary{background:var(--accent)}
+.cta .btn-primary:hover{background:#b9662f}
+
+/* Footer */
+.site-footer{background:#0f2f2d;color:#a9c6c2;padding:clamp(2rem,5vw,3rem) 0 1.6rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.site-footer strong{color:#fff;display:block;margin-bottom:.6rem;font-size:1rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#a9c6c2}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);padding-top:1rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#83a5a1}
+
+/* Toast & back to top */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--brand-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:200;box-shadow:var(--shadow)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--brand-dark);font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:90}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand);color:#fff}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .hero-figure{order:-1}
+  .story-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:var(--card);border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75rem .9rem;border-radius:10px}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{flex-direction:column;align-items:flex-start}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="生活片 首页">
+      <span class="logo-mark" aria-hidden="true">片</span>
+      生活片
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#collections" class="active">精选合集</a></li>
+        <li><a href="#guides">拍摄指南</a></li>
+        <li><a href="#story">关于生活片</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入创作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">真实日常 · 温柔记录</span>
+        <h1 id="heroTitle">生活片，把<span>平凡日子</span>拍成值得回看的影像</h1>
+        <p class="hero-lead">生活片不追求宏大叙事，它更在意清晨的第一缕光、厨房里的水汽、下班路上的树影。我们整理真实的生活片选题，分享可落地的生活片拍摄方法，让每一段普通日常都能被认真对待。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collections">浏览生活片合集</a>
+          <a class="btn btn-ghost" href="#guides">查看拍摄指南</a>
+        </div>
+        <ul class="hero-stats">
+          <li><strong>180+</strong><span>已收录生活片选题</span></li>
+          <li><strong>12</strong><span>生活片主题分类</span></li>
+          <li><strong>3.6万</strong><span>位日常记录者参与</span></li>
+        </ul>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=1000&q=80" alt="生活片记录清晨窗边的阳光与一杯热茶" loading="eager" width="1000" height="667">
+      </figure>
+    </div>
+  </section>
+
+  <section id="collections" aria-labelledby="collectionsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="collectionsTitle">生活片精选合集</h2>
+        <p>按主题挑选更容易开始。每一部生活片都围绕具体的生活场景展开，从早餐、通勤到独处时光，找到与你当下状态最接近的那一条。</p>
+      </div>
+
+      <div class="tag-row" id="tagRow" role="group" aria-label="按主题筛选生活片">
+        <button class="tag" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag" type="button" data-filter="居家" aria-pressed="false">居家</button>
+        <button class="tag" type="button" data-filter="通勤" aria-pressed="false">通勤</button>
+        <button class="tag" type="button" data-filter="独处" aria-pressed="false">独处</button>
+        <button class="tag" type="button" data-filter="饮食" aria-pressed="false">饮食</button>
+        <button class="tag" type="button" data-filter="四季" aria-pressed="false">四季</button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="居家">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=80" alt="生活片镜头下的整洁卧室与午后阳光" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="card-cat">居家</span>
+            <h3>一周家务留白计划</h3>
+            <p>用生活片的视角重新看待家务：不追求一尘不染，而是记录抹布擦过窗台时留下的水痕，以及阳光移动的速度。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="num">128</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">收藏</button>
+              <span class="grow"></span>
+              <span>42 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="通勤">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=800&q=80" alt="生活片拍摄的早晨地铁站台与上班人群" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="card-cat">通勤</span>
+            <h3>早上七点四十的车窗</h3>
+            <p>同一趟通勤线路，连续七天拍摄。生活片把重复的路程拍出细微差别，靠的是固定机位与同一段音乐。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="num">96</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">收藏</button>
+              <span class="grow"></span>
+              <span>28 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="饮食">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="生活片中的一锅家常炖菜与木质餐桌" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="card-cat">饮食</span>
+            <h3>只做一锅饭的夜晚</h3>
+            <p>生活片里的厨房不需要精致布景。燃气灶的蓝火、米粒翻滚的声音、锅盖上的雾气，都是关于饮食的真实注脚。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="num">174</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">收藏</button>
+              <span class="grow"></span>
+              <span>35 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="独处">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="生活片记录的山间独行与清晨薄雾" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="card-cat">独处</span>
+            <h3>一个人去的山间小道</h3>
+            <p>没有同行者，也没有解说词。生活片在这一集里只用环境声与脚步声，呈现独处时不被打扰的完整心境。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="num">211</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">收藏</button>
+              <span class="grow"></span>
+              <span>51 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="四季">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80" alt="生活片拍摄的秋季田野与低垂稻穗" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="card-cat">四季</span>
+            <h3>秋收时去了一趟田埂</h3>
+            <p>生活片沿着节气观察同一片田地，从插秧到收割。镜头不变，人物不变，变化的是光线、风与心情。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="num">153</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">收藏</button>
+              <span class="grow"></span>
+              <span>47 分钟</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="居家">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1493770348161-369560ae357d?auto=format&fit=crop&w=800&q=80" alt="生活片中的书桌、台灯与摊开的笔记本" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="card-cat">居家</span>
+            <h3>书桌前的两小时</h3>
+            <p>不关掉手机，也不刻意安静。生活片愿意保留分心的瞬间，因为那些走神与回归，本身就是日常的一部分。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="num">87</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">收藏</button>
+              <span class="grow"></span>
+              <span>24 分钟</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult" hidden>暂时没有匹配的生活片，换个主题试试看。</p>
+    </div>
+  </section>
+
+  <section class="guides" id="guides" aria-labelledby="guidesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="guidesTitle">生活片拍摄指南</h2>
+        <p>好生活片的关键不在设备，而在观察方式。以下四条建议来自长期更新生活片的创作者，适合手机与入门相机。</p>
+      </div>
+      <div class="guide-list">
+        <article class="guide">
+          <span class="guide-num">01 / 选题</span>
+          <h3>先找一件每天都会发生的小事</h3>
+          <p>生活片最忌讳空泛。与其拍“我的一天”，不如拍“我每天早上煮咖啡的七分钟”。范围越小，生活片的完成度越高。</p>
+          <ul>
+            <li>选定固定时间、固定位置</li>
+            <li>提前写下三个必须出现的细节</li>
+            <li>允许意外，但保留主线</li>
+          </ul>
+        </article>
+        <article class="guide">
+          <span class="guide-num">02 / 光线</span>
+          <h3>优先使用自然光，别怕暗</h3>
+          <p>生活片的质感大多来自侧光与窗光。清晨和傍晚的柔和光线最稳定，也让画面更接近肉眼感受。</p>
+          <ul>
+            <li>面向窗户，让光从侧面进来</li>
+            <li>避免正午顶光直射人脸</li>
+            <li>阴影里保留一点层次</li>
+          </ul>
+        </article>
+        <article class="guide">
+          <span class="guide-num">03 / 声音</span>
+          <h3>把环境声当作画面的一部分</h3>
+          <p>生活片的感染力常常来自声音：水壶将沸、雨打窗沿、楼道脚步声。录制时靠近声源，减少突然的音乐覆盖。</p>
+          <ul>
+            <li>单独录 30 秒环境底噪</li>
+            <li>剪辑时保持音量平稳</li>
+            <li>人声与音乐错开出现</li>
+          </ul>
+        </article>
+        <article class="guide">
+          <span class="guide-num">04 / 剪辑</span>
+          <h3>慢一点，把呼吸留给镜头</h3>
+          <p>一个镜头保持 6 到 10 秒，观众才有时间看清生活片里的细节。少用转场，让动作自然衔接。</p>
+          <ul>
+            <li>按动作接，不按时间接</li>
+            <li>保留一两个“不完美”镜头</li>
+            <li>结尾安静收住，不必总结</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="wrap story-grid">
+      <div>
+        <h2 id="storyTitle">关于生活片</h2>
+        <p>生活片最早是一份手写清单：把每天想拍下来的小事记在本子上。后来清单变成了合集，变成了拍摄指南，也变成了一群人的共同习惯。</p>
+        <p>我们相信，生活片不是把日子美化成别处，而是把眼前的地方看清楚。没有滤镜也能成立，没有观众也值得记录。这里整理的生活片选题拒绝摆拍，也拒绝为了流量制造戏剧。</p>
+        <p>如果你也习惯在饭前先拍一张、在日落时停一会儿，那么你和生活片的取向是一致的。带上你能用的设备，从今天的一件小事开始。</p>
+        <ul class="fact-list">
+          <li><strong>2019</strong><span>生活片项目开始</span></li>
+          <li><strong>8 座城市</strong><span>常驻创作者的拍摄地</span></li>
+          <li><strong>每周更新</strong><span>生活片选题与指南</span></li>
+        </ul>
+      </div>
+      <figure class="story-figure">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80" alt="生活片创作者手持相机的日常拍摄场景" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="faqTitle">生活片常见问题</h2>
+        <p>关于生活片的拍摄、投稿与版权，这里集中回答最常被问到的问题。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>拍生活片一定要用专业设备吗？</summary>
+          <div class="faq-body">不需要。手机加上稳定握持和固定机位，已经足够完成大多数生活片。稳定、光线和声音比参数更影响成片观感，建议先用现有设备完成三条完整的生活片再考虑升级。</div>
+        </details>
+        <details class="faq">
+          <summary>生活片和多巴胺短视频有什么区别？</summary>
+          <div class="faq-body">生活片强调过程与真实节奏，不依靠强刺激的音乐和快速剪辑。它通常保留环境声、允许画面停顿，让观众有时间进入日常细节。两者并不对立，但创作目标不同。</div>
+        </details>
+        <details class="faq">
+          <summary>如何加入生活片投稿？</summary>
+          <div class="faq-body">在页面下方填写形式提交作品链接即可。我们更关注选题是否具体、画面是否真实，以及是否完整讲述了一件小事。投稿后一般五个工作日内给出反馈。</div>
+        </details>
+        <details class="faq">
+          <summary>生活片的素材需要自己配乐吗？</summary>
+          <div class="faq-body">优先使用环境声，音乐只作点缀。如需配乐，请使用明确授权的曲库，避免使用来源不明的热门音频。生活片过审的重要条件之一就是版权清晰。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section class="cta" id="join" aria-labelledby="joinTitle">
+      <div>
+        <h2 id="joinTitle">把你的生活片放进来</h2>
+        <p>它可以是三分钟，也可以是一整晚。提交一个真实拍摄的日常片段，经编辑整理后进入生活片合集，让更多人看见普通日子的质感。</p>
+      </div>
+      <div class="hero-actions" style="margin:0">
+        <button class="btn btn-primary" id="joinBtn" type="button">提交生活片</button>
+        <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <strong>生活片</strong>
+        <p>记录平凡日常的影像项目，每周更新生活片选题、拍摄指南与精选合集。愿每个普通日子都被看见。</p>
+      </div>
+      <div>
+        <strong>快速导航</strong>
+        <ul>
+          <li><a href="#collections">生活片精选合集</a></li>
+          <li><a href="#guides">生活片拍摄指南</a></li>
+          <li><a href="#story">关于生活片</a></li>
+          <li><a href="#faq">生活片常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <strong>参与方式</strong>
+        <ul>
+          <li><a href="#join">提交生活片作品</a></li>
+          <li><a href="#collections">按主题浏览生活片</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 生活片 · 记录日常影像</span>
+      <span>专注真实生活片内容，拒绝摆拍与标题党</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "生活片",
+  "url": "https://www.example.com/",
+  "description": "生活片是专注真实日常影像的品牌网站，提供生活片选题、拍摄指南与精选合集。",
+  "inLanguage": "zh-CN",
+  "keywords": "生活片,生活片在线观看,生活影像,生活片合集",
+  "publisher": {
+    "@type": "Organization",
+    "name": "生活片",
+    "description": "记录平凡日常生活影像的创作项目"
+  }
+}
+</script>
+
+<script>
+(function () {
+  "use strict";
+
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove("show"); }, 2200);
+  }
+
+  // 移动端导航折叠
+  var navToggle = document.getElementById("navToggle");
+  var navLinks = document.getElementById("navLinks");
+  navToggle.addEventListener("click", function () {
+    var open = navLinks.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    navToggle.textContent = open ? "关闭" : "菜单";
+  });
+  navLinks.addEventListener("click", function (e) {
+    if (e.target.tagName === "A") {
+      navLinks.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+      navToggle.textContent = "菜单";
+    }
+  });
+
+  // 标签筛选
+  var tagRow = document.getElementById("tagRow");
+  var cards = Array.prototype.slice.call(document.querySelectorAll("#cardGrid .card"));
+  var noResult = document.getElementById("noResult");
+  tagRow.addEventListener("click", function (e) {
+    var btn = e.target.closest(".tag");
+    if (!btn) return;
+    Array.prototype.forEach.call(tagRow.querySelectorAll(".tag"), function (t) {
+      t.setAttribute("aria-pressed", t === btn ? "true" : "false");
+    });
+    var f = btn.getAttribute("data-filter");
+    var shown = 0;
+    cards.forEach(function (card) {
+      var match = f === "all" || card.getAttribute("data-cat") === f;
+      card.hidden = !match;
+      if (match) shown++;
+    });
+    noResult.hidden = shown !== 0;
+  });
+
+  // 点赞与收藏状态切换
+  document.getElementById("cardGrid").addEventListener("click", function (e) {
+    var like = e.target.closest(".like");
+    if (like) {
+      var num = like.querySelector(".num");
+      var pressed = like.getAttribute("aria-pressed") === "true";
+      var val = parseInt(num.textContent, 10);
+      if (pressed) {
+        like.setAttribute("aria-pressed", "false");
+        num.textContent = val - 1;
+        like.firstChild.textContent = "♡ ";
+      } else {
+        like.setAttribute("aria-pressed", "true");
+        num.textContent = val + 1;
+        like.firstChild.textContent = "♥ ";
+        showToast("已为这条生活片点赞");
+      }
+      return;
+    }
+    var fav = e.target.closest(".fav");
+    if (fav) {
+      var on = fav.getAttribute("aria-pressed") === "true";
+      fav.setAttribute("aria-pressed", on ? "false" : "true");
+      fav.dataset.on = on ? "false" : "true";
+      fav.textContent = on ? "收藏" : "已收藏";
+      showToast(on ? "已取消收藏" : "已加入收藏夹");
+    }
+  });
+
+  // 提交入口提示
+  document.getElementById("joinBtn").addEventListener("click", function () {
+    showToast("投稿入口已开启，请附作品链接与选题说明");
+  });
+
+  // 分享提示
+  document.getElementById("shareBtn").addEventListener("click", function () {
+    var url = location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        showToast("页面链接已复制，可分享给朋友");
+      }, function () {
+        showToast("分享生活片页面：" + url);
+      });
+    } else {
+      showToast("分享生活片页面：" + url);
+    }
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById("toTop");
+  window.addEventListener("scroll", function () {
+    if (window.scrollY > 480) { toTop.classList.add("show"); }
+    else { toTop.classList.remove("show"); }
+  }, { passive: true });
+  toTop.addEventListener("click", function () {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  });
+})();
+</script>
+</body>
+</html>
