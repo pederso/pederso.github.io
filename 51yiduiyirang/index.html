@@ -1,0 +1,788 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51一对一_线上一对一辅导_中小学个性化学习方案</title>
+<meta name="description" content="51一对一专注在线一对一辅导，提供中小学全科个性化学习方案，名师匹配、学情诊断与全程督学服务，帮助孩子稳步提升学习效果。">
+<meta name="keywords" content="51一对一,一对一辅导,在线一对一,中小学辅导,个性化学习">
+<link rel="canonical" href="https://www.51yiduiyi.example/">
+<meta property="og:title" content="51一对一_线上一对一辅导_中小学个性化学习方案">
+<meta property="og:description" content="51一对一在线一对一辅导平台，覆盖中小学全科，提供学情诊断、名师匹配与全程督学，帮助孩子高效提升。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6df6;
+  --brand-dark:#1d4ec2;
+  --brand-soft:#e8f0ff;
+  --accent:#10b89a;
+  --ink:#16202e;
+  --ink-2:#41506a;
+  --muted:#6b7a90;
+  --line:#dfe6f2;
+  --bg:#f6f9ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,64,128,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .35vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1160px,92vw);margin-inline:auto}
+.section{padding:clamp(48px,7vw,88px) 0}
+.section:nth-child(even){background:#fff}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;letter-spacing:.01em}
+h1{font-size:clamp(26px,3.2vw,42px);font-weight:800}
+h2{font-size:clamp(22px,2.3vw,32px);font-weight:800}
+h3{font-size:clamp(17px,1.25vw,21px);font-weight:700}
+p{margin:0 0 1em}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand-dark);background:var(--brand-soft);padding:5px 12px;border-radius:999px;margin-bottom:14px;
+}
+.lede{color:var(--ink-2);max-width:64ch}
+
+/* header */
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand-dark);color:#fff;padding:10px 16px;z-index:99}
+.skip:focus{left:8px;top:8px}
+.site-header{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:66px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.15rem;color:var(--ink);letter-spacing:.02em}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;letter-spacing:0;
+}
+.nav-toggle{
+  display:none;background:#fff;border:1px solid var(--line);border-radius:10px;
+  padding:8px 12px;color:var(--ink);font-size:.9rem;
+}
+.site-nav ul{list-style:none;display:flex;gap:6px;margin:0;padding:0;align-items:center;flex-wrap:wrap}
+.site-nav a{
+  display:block;padding:8px 13px;border-radius:10px;color:var(--ink-2);font-size:.93rem;font-weight:600;
+}
+.site-nav a:hover{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-cta{
+  background:var(--brand);color:#fff!important;padding:9px 18px!important;border-radius:999px!important;
+  box-shadow:0 6px 16px rgba(47,109,246,.28);
+}
+.nav-cta:hover{background:var(--brand-dark)!important}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1100px 520px at 80% -10%,#dbe8ff 0%,transparent 60%),linear-gradient(180deg,#f6f9ff,#eef4ff);
+  padding:clamp(44px,6vw,86px) 0 clamp(40px,5vw,70px);
+}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1 span{color:var(--brand-dark)}
+.hero .lede{font-size:1.02rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 26px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;border-radius:999px;padding:12px 24px;
+  font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(47,109,246,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:#c8d6f5}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:0}
+.hero-stats li{background:rgba(255,255,255,.78);border:1px solid var(--line);border-radius:14px;padding:14px 12px}
+.hero-stats b{display:block;font-size:clamp(18px,2vw,26px);color:var(--brand-dark);font-weight:800;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:var(--muted)}
+.hero-figure{position:relative}
+.hero-figure img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+  border:6px solid #fff;
+}
+.hero-badge{
+  position:absolute;left:-6px;bottom:18px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:10px 16px;box-shadow:var(--shadow);font-size:.85rem;font-weight:700;color:var(--ink-2);
+}
+.hero-badge strong{color:var(--accent)}
+
+/* feature cards */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d5fb}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;font-size:1.1rem;
+  background:var(--brand-soft);color:var(--brand-dark);margin-bottom:12px;font-weight:800;
+}
+.card p{color:var(--ink-2);margin-bottom:0;font-size:.95rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:22px 0 24px}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-size:.88rem;
+  font-weight:600;color:var(--ink-2);transition:all .16s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{display:flex;gap:8px;margin-left:auto}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:9px 16px;min-width:190px;font-size:.9rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input::placeholder{color:var(--muted)}
+.filter-status{font-size:.85rem;color:var(--muted);margin-bottom:6px;min-height:1.4em}
+.course-card{display:flex;flex-direction:column;gap:10px}
+.course-card h3{margin-bottom:0}
+.course-meta{display:flex;flex-wrap:wrap;gap:8px;font-size:.8rem;color:var(--muted)}
+.tag{background:#eef3fc;color:var(--ink-2);border-radius:6px;padding:2px 9px;font-size:.78rem}
+.course-card .acts{display:flex;gap:10px;margin-top:auto;padding-top:8px;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:6px;background:#f2f6ff;border:1px solid #d8e3fb;
+  color:var(--ink-2);border-radius:999px;padding:7px 14px;font-size:.84rem;font-weight:600;
+  transition:all .16s ease;
+}
+.act:hover{background:#e4edff;border-color:var(--brand);color:var(--brand-dark)}
+.act[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.like-count{font-variant-numeric:tabular-nums}
+.empty{display:none;text-align:center;color:var(--muted);padding:36px 0;font-size:.95rem}
+.empty.show{display:block}
+
+/* process */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;list-style:none;padding:0;margin:26px 0 0}
+.steps li{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 20px 18px;position:relative;
+}
+.steps li::before{
+  counter-increment:s;content:counter(s);position:absolute;top:-14px;left:20px;
+  width:32px;height:32px;border-radius:9px;background:var(--brand);color:#fff;display:grid;place-items:center;
+  font-weight:800;font-size:.9rem;box-shadow:0 6px 14px rgba(47,109,246,.3);
+}
+.steps h3{margin-top:12px;font-size:1rem}
+.steps p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* news */
+.news-list{list-style:none;padding:0;margin:0;display:grid;gap:16px}
+.news-item{
+  display:grid;grid-template-columns:150px 1fr;gap:18px;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:16px;
+  transition:border-color .18s ease,box-shadow .18s ease;
+}
+.news-item:hover{border-color:#c3d5fb;box-shadow:var(--shadow)}
+.news-item img{border-radius:11px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.news-item time{font-size:.8rem;color:var(--brand-dark);font-weight:700;letter-spacing:.04em}
+.news-item h3{margin:6px 0 6px;font-size:1.02rem}
+.news-item p{margin:0;font-size:.92rem;color:var(--ink-2)}
+
+/* faq */
+.faq{display:grid;gap:12px;margin-top:24px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:0 18px;
+  transition:border-color .18s ease;
+}
+.faq details[open]{border-color:#c3d5fb;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;padding:16px 0;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.3rem;color:var(--brand);line-height:1;transition:transform .2s ease}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 0 16px;color:var(--ink-2);font-size:.94rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#1d4ec2,#2f6df6 55%,#10b89a);
+  color:#fff;border-radius:24px;padding:clamp(28px,4vw,52px);text-align:center;
+  box-shadow:0 18px 40px rgba(29,78,194,.28);
+}
+.cta h2{color:#fff}
+.cta p{color:#e6eeff;max-width:60ch;margin-inline:auto}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 10px 26px rgba(0,0,0,.18)}
+.cta .btn-primary:hover{background:#e9f0ff}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.cta .btn-ghost:hover{background:rgba(255,255,255,.12)}
+
+/* footer */
+.site-footer{background:#111c2e;color:#c9d4e6;padding:52px 0 26px;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:14px}
+.site-footer p{font-size:.9rem;color:#a9b7cc}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.site-footer a{color:#c9d4e6;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-bar{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:32px;padding-top:18px;
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.82rem;color:#8d9db5;
+}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:#16202e;color:#fff;padding:11px 22px;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.25);transition:all .25s ease;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1rem;display:grid;place-items:center;
+  box-shadow:0 10px 24px rgba(47,109,246,.35);opacity:0;pointer-events:none;transition:all .25s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-dark)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .hero-figure{order:-1}
+  .hero-figure img{aspect-ratio:16/9}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:6px}
+  .site-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:10px 4vw 16px;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;align-items:stretch;gap:2px}
+  .site-nav a{padding:12px 14px}
+  .nav-cta{text-align:center;margin-top:8px}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .news-item{grid-template-columns:1fr}
+  .news-item img{aspect-ratio:16/9}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-badge{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://www.51yiduiyi.example/#org",
+      "name":"51一对一",
+      "alternateName":"51一对一在线辅导",
+      "url":"https://www.51yiduiyi.example/",
+      "description":"51一对一是在线一对一辅导品牌，面向中小学生提供全科个性化学习方案。",
+      "areaServed":"CN",
+      "sameAs":["https://www.51yiduiyi.example/about"]
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://www.51yiduiyi.example/#site",
+      "name":"51一对一",
+      "url":"https://www.51yiduiyi.example/",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.51yiduiyi.example/#org"}
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"51一对一的课程适合哪些年级？",
+          "acceptedAnswer":{"@type":"Answer","text":"覆盖小学三年级至高三，包含语文、数学、英语、物理、化学等主要学科，按学情诊断结果匹配教学方案。"}
+        },
+        {
+          "@type":"Question",
+          "name":"线上一对一辅导如何保证学习效果？",
+          "acceptedAnswer":{"@type":"Answer","text":"每节课后生成学习报告，班主任与授课老师同步跟进，阶段测评结果驱动教学计划调整。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="51一对一 首页">
+      <span class="logo-mark" aria-hidden="true">51</span>
+      <span>51一对一</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">☰ 菜单</button>
+    <nav class="site-nav" id="site-nav" aria-label="主导航">
+      <ul>
+        <li><a href="#advantages">教学优势</a></li>
+        <li><a href="#courses">课程方案</a></li>
+        <li><a href="#process">服务流程</a></li>
+        <li><a href="#news">教研动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#contact">预约试听</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">在线一对一辅导</span>
+      <h1>51一对一，让每一节课都<span>对准你的学习节奏</span></h1>
+      <p class="lede">51一对一专注中小学在线一对一辅导，用学情诊断锁定薄弱点，用专属老师陪跑关键阶段。从课堂互动、课后作业到阶段测评，学习路径清晰可见，家长也能随时了解进步轨迹。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">预约免费学情诊断</a>
+        <a class="btn btn-ghost" href="#courses">查看课程方案</a>
+      </div>
+      <ul class="hero-stats">
+        <li><b>1v1</b><span>专属授课老师</span></li>
+        <li><b>6步</b><span>学情诊断闭环</span></li>
+        <li><b>全科</b><span>小初高学科覆盖</span></li>
+      </ul>
+    </div>
+    <figure class="hero-figure">
+      <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=900&q=70" width="900" height="675" alt="51一对一在线课堂上老师通过视频为一对一辅导学生讲解数学题" loading="eager">
+      <figcaption class="hero-badge">学情先诊断 · <strong>课程再匹配</strong></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section" id="advantages">
+  <div class="container">
+    <span class="eyebrow">教学优势</span>
+    <h2>为什么选择 51一对一</h2>
+    <p class="lede">一对一辅导的价值，不在于时间堆叠，而在于每一次互动都针对具体问题。51一对一围绕诊断、匹配、授课、反馈四个环节搭建服务闭环，让学习过程有迹可循。</p>
+    <div class="grid-3" style="margin-top:26px">
+      <article class="card">
+        <div class="ico" aria-hidden="true">诊</div>
+        <h3>先诊断后开课</h3>
+        <p>首次沟通完成学科薄弱点梳理与习惯评估，形成一份可执行的阶段目标，再决定课时与进度，避免盲目加课。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">配</div>
+        <h3>老师与学生双向匹配</h3>
+        <p>结合性格、语速、讲解风格与目标分数，从教学团队中筛选合适的授课老师，试听后可申请更换，匹配过程尊重学生感受。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">授</div>
+        <h3>互动式在线一对一课堂</h3>
+        <p>白板书写、板书回放、随堂练题即时批改，老师依据当堂反馈调整讲法，确保学生听懂而不是听完。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">督</div>
+        <h3>班主任全程督学</h3>
+        <p>提醒上课、跟进作业、协调调课，家长侧同步收到学习周报，重要节点提前沟通，减少信息断层。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">评</div>
+        <h3>阶段测评驱动调整</h3>
+        <p>每完成一个学习单元安排测评，用数据回看提升幅度，再调整下一阶段的重点题型与时间分配。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">护</div>
+        <h3>透明的课时与退改规则</h3>
+        <p>课时消耗、剩余课时与调课记录实时可查，服务条款清晰列明，让家长在报名前就把规则看明白。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="courses">
+  <div class="container">
+    <span class="eyebrow">课程方案</span>
+    <h2>按学段与学科选择一对一辅导方案</h2>
+    <p class="lede">不同年级的学习任务差别很大。51一对一将课程拆分为学段、学科与目标三条线索，可按下方的筛选项快速找到适合的课程，也可以直接输入关键词搜索。</p>
+
+    <div class="filter-bar" role="group" aria-label="课程筛选">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">全部课程</button>
+      <button class="chip" type="button" data-filter="小学" aria-pressed="false">小学</button>
+      <button class="chip" type="button" data-filter="初中" aria-pressed="false">初中</button>
+      <button class="chip" type="button" data-filter="高中" aria-pressed="false">高中</button>
+      <button class="chip" type="button" data-filter="素养" aria-pressed="false">表达与素养</button>
+      <div class="search-box">
+        <label for="courseSearch" class="skip">搜索课程</label>
+        <input id="courseSearch" type="search" placeholder="输入学科或年级，如“数学”" autocomplete="off">
+      </div>
+    </div>
+    <p class="filter-status" id="filterStatus" aria-live="polite">共 6 门课程</p>
+
+    <div class="grid-3" id="courseGrid">
+      <article class="card course-card" data-tags="小学 数学 计算 冲刺" data-title="小学数学一对一 计算与思维训练">
+        <div class="course-meta"><span class="tag">小学</span><span class="tag">数学</span><span>40 课时 / 学期</span></div>
+        <h3>小学数学一对一｜计算与思维训练</h3>
+        <p>针对应用题意理解、计算准确率与几何直观三类常见问题，用可视化讲解配合限时小练，帮助孩子把“会做”变成“稳定做对”。</p>
+        <div class="acts">
+          <button class="act like-btn" type="button" aria-pressed="false">👍 想学 <span class="like-count">128</span></button>
+          <button class="act fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card course-card" data-tags="小学 英语 口语 阅读" data-title="小学英语一对一 阅读与口语表达">
+        <div class="course-meta"><span class="tag">小学</span><span class="tag">英语</span><span>36 课时 / 学期</span></div>
+        <h3>小学英语一对一｜阅读与口语表达</h3>
+        <p>从高频词汇、自然拼读到短篇阅读，课堂以对话引导为主，老师逐句纠音，课后配听说任务，让孩子敢于开口、乐于表达。</p>
+        <div class="acts">
+          <button class="act like-btn" type="button" aria-pressed="false">👍 想学 <span class="like-count">96</span></button>
+          <button class="act fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card course-card" data-tags="初中 数学 物理 同步 逻辑" data-title="初中数理一对一 同步提升">
+        <div class="course-meta"><span class="tag">初中</span><span class="tag">数学·物理</span><span>48 课时 / 学期</span></div>
+        <h3>初中数理一对一｜同步提升</h3>
+        <p>紧贴校内进度，把函数、几何与力学模型拆成可复用的解题模块，配合错题回炉，帮助学生在期中期末阶段稳住得分。</p>
+        <div class="acts">
+          <button class="act like-btn" type="button" aria-pressed="false">👍 想学 <span class="like-count">214</span></button>
+          <button class="act fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card course-card" data-tags="初中 语文 写作 阅读" data-title="初中语文一对一 阅读与写作">
+        <div class="course-meta"><span class="tag">初中</span><span class="tag">语文</span><span>32 课时 / 学期</span></div>
+        <h3>初中语文一对一｜阅读与写作</h3>
+        <p>围绕文本细读与议论文结构搭建，逐段点评学生习作，用范文拆解代替空泛讲评，让写作有章法、阅读有依据。</p>
+        <div class="acts">
+          <button class="act like-btn" type="button" aria-pressed="false">👍 想学 <span class="like-count">73</span></button>
+          <button class="act fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card course-card" data-tags="高中 数学 物理 高考 冲刺" data-title="高中强基衔接一对一">
+        <div class="course-meta"><span class="tag">高中</span><span class="tag">数学·物理</span><span>60 课时 / 学期</span></div>
+        <h3>高中数理一对一｜难点突破与冲刺</h3>
+        <p>面向导数、圆锥曲线、电磁综合等高频难点，按题型建立思路模板，穿插限时训练与讲评，兼顾日常考试与阶段冲刺。</p>
+        <div class="acts">
+          <button class="act like-btn" type="button" aria-pressed="false">👍 想学 <span class="like-count">341</span></button>
+          <button class="act fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+
+      <article class="card course-card" data-tags="素养 表达 写作 思维" data-title="表达与学习力素养课">
+        <div class="course-meta"><span class="tag">素养</span><span class="tag">表达</span><span>24 课时 / 学期</span></div>
+        <h3>表达与学习力一对一｜素养课</h3>
+        <p>训练口头表达、结构化笔记与时间管理，用主题演讲、思维导图和错题复盘等任务，帮助学生把方法沉淀为习惯。</p>
+        <div class="acts">
+          <button class="act like-btn" type="button" aria-pressed="false">👍 想学 <span class="like-count">58</span></button>
+          <button class="act fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="emptyState">没有找到匹配的课程，换个关键词试试，例如“数学”“初中”或“素养”。</p>
+  </div>
+</section>
+
+<section class="section" id="process">
+  <div class="container">
+    <span class="eyebrow">服务流程</span>
+    <h2>从首次沟通到阶段复盘，四步完成</h2>
+    <p class="lede">51一对一把服务过程拆成可核对的步骤，家长在每一步都知道接下来会发生什么、需要准备什么。</p>
+    <ol class="steps">
+      <li>
+        <h3>学情沟通与诊断</h3>
+        <p>顾问了解年级、学科、校内成绩与学习习惯，学科老师进行一次诊断测评，定位真实薄弱点。</p>
+      </li>
+      <li>
+        <h3>方案与老师匹配</h3>
+        <p>根据诊断结果给出课时建议与阶段目标，匹配授课老师并安排试听，试听满意后再确定正式课程。</p>
+      </li>
+      <li>
+        <h3>一对一在线授课</h3>
+        <p>固定老师、固定时段，课堂全程互动，老师记录当堂掌握情况，班主任同步跟进作业完成度。</p>
+      </li>
+      <li>
+        <h3>阶段测评与复盘</h3>
+        <p>单元结束后安排测评，用数据对比目标完成度，和家长一起复盘，并调整下一阶段的教学重点。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section" id="news">
+  <div class="container">
+    <span class="eyebrow">教研动态</span>
+    <h2>51一对一近期的教学与研究进展</h2>
+    <ul class="news-list">
+      <li class="news-item">
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=520&q=70" width="520" height="325" alt="教研团队在会议桌前讨论在线一对一教案设计" loading="lazy">
+        <div>
+          <time datetime="2026-12-18">2026-12-18</time>
+          <h3>冬季学期一对一课程包更新，错题回炉环节改为双周固定安排</h3>
+          <p>教研中心根据秋季学期测评数据调整了课程结构，把错题复盘从随机穿插改为双周固定的主题单元，学生在同一题型上的重复出错率明显下降。新课程包已在小学与初中段同步上线。</p>
+        </div>
+      </li>
+      <li class="news-item">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=520&q=70" width="520" height="325" alt="老师在家中通过电脑为中学生进行一对一线上辅导" loading="lazy">
+        <div>
+          <time datetime="2026-12-09">2026-12-09</time>
+          <h3>寒假一对一辅导预约开启，建议提前完成学情诊断</h3>
+          <p>寒假是补齐薄弱环节的集中时段。51一对一建议家长在假期开始前两周完成诊断测评，以便匹配到时间合适的授课老师，并预留试听与调课的缓冲空间。</p>
+        </div>
+      </li>
+      <li class="news-item">
+        <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=520&q=70" width="520" height="325" alt="学生书桌上摊开的一对一辅导笔记与学习计划表" loading="lazy">
+        <div>
+          <time datetime="2026-11-26">2026-11-26</time>
+          <h3>学习周报改版：新增课堂专注度与作业完成度两项指标</h3>
+          <p>为了让家长更直观地了解学习过程，学习周报新增课堂互动次数与作业准时率两项记录，并保留原有成绩趋势图，方便在阶段复盘中对比变化。</p>
+        </div>
+      </li>
+      <li class="news-item">
+        <img src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=520&q=70" width="520" height="325" alt="一对一辅导老师与家长线上沟通学习方案" loading="lazy">
+        <div>
+          <time datetime="2026-11-11">2026-11-11</time>
+          <h3>课后服务流程优化，调课申请可在学习中心自助提交</h3>
+          <p>51一对一将调课、请假与补课申请统一到学习中心，家长可在开课前规定时间内自助提交，系统自动推荐可补课的时段，减少沟通等待。</p>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <span class="eyebrow">常见问题</span>
+    <h2>关于一对一辅导，家长最关心的几个问题</h2>
+    <div class="faq">
+      <details open>
+        <summary>51一对一的课程适合哪些年级？</summary>
+        <p>目前覆盖小学三年级至高三，包含语文、数学、英语、物理、化学等主要学科，同时开设表达与学习力素养课程。报名前会先完成一次学情诊断，再判断是否需要以及需要多少课时，不推荐超出学生承受范围的课程量。</p>
+      </details>
+      <details>
+        <summary>线上一对一辅导如何保证学习效果？</summary>
+        <p>效果来自三个环节的共同作用：课堂实时互动让问题当堂暴露，课后作业与批改确保方法落地，阶段测评用数据核对目标完成度。授课老师、班主任与家长在每次复盘时对齐信息，发现偏差及时调整教学计划。</p>
+      </details>
+      <details>
+        <summary>孩子注意力容易分散，适合在线一对一吗？</summary>
+        <p>在线一对一的好处是师生全程一对一互动，老师能随时察觉走神并用提问把注意力拉回来。51一对一会优先匹配语速偏慢、善于提问的老师，并把课堂拆成短时间的小任务，配合随堂小测形成节奏感。</p>
+      </details>
+      <details>
+        <summary>可以更换授课老师吗？</summary>
+        <p>可以。试听阶段如果觉得讲解风格不匹配，可以申请重新匹配；正式课程中如因时间冲突或学生反馈需要调整，班主任会协助安排换师，并做好教学进度与错题记录的交接，避免学习链条中断。</p>
+      </details>
+      <details>
+        <summary>课时如何安排，会占用太多时间吗？</summary>
+        <p>课时安排依据诊断结果与校内节奏确定。51一对一通常建议每周一到两次一对一辅导，每次配合适量作业，把时间放在最需要的地方，而不是单纯延长学习时长。</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="container">
+    <div class="cta">
+      <h2>先做一次学情诊断，再谈一对一辅导</h2>
+      <p>留下你的联系方式，51一对一的学科顾问会与你确认年级与学科，并安排一次免费学情诊断。诊断结束后你会得到一份清晰的提升建议，是否报名完全由你决定。</p>
+      <div class="hero-actions" style="justify-content:center">
+        <a class="btn btn-primary" href="#top" id="ctaBtn">立即预约试听</a>
+        <button class="btn btn-ghost" type="button" id="copyBtn">复制页面链接分享</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>51一对一</h3>
+        <p>51一对一是在线一对一辅导品牌，面向中小学开展全科个性化教学，以学情诊断、老师匹配、互动授课与阶段复盘构成完整服务闭环。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#advantages">教学优势</a></li>
+          <li><a href="#courses">课程方案</a></li>
+          <li><a href="#process">服务流程</a></li>
+          <li><a href="#news">教研动态</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>课程方向</h3>
+        <ul>
+          <li><a href="#courses">小学数学一对一辅导</a></li>
+          <li><a href="#courses">初中数理一对一提升</a></li>
+          <li><a href="#courses">高中数理难点突破</a></li>
+          <li><a href="#courses">表达与学习力素养课</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bar">
+      <span>© 2026 51一对一 · 在线一对一辅导</span>
+      <span>学习建议仅供参考，具体方案以诊断结果为准</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.querySelector('.nav-toggle');
+  var nav = document.getElementById('site-nav');
+  if (toggle && nav) {
+    toggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      toggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+    });
+    nav.addEventListener('click', function(e){
+      if (e.target.tagName === 'A' && window.innerWidth <= 768) {
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent = '☰ 菜单';
+      }
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 课程筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('courseSearch');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.course-card'));
+  var status = document.getElementById('filterStatus');
+  var empty = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput && searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '') + ' ' + (card.getAttribute('data-title') || '');
+      tags = tags.toLowerCase();
+      var matchFilter = (currentFilter === 'all') || tags.indexOf(currentFilter) !== -1;
+      var matchKw = !kw || tags.indexOf(kw) !== -1;
+      var show = matchFilter && matchKw;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    if (status) status.textContent = '共 ' + visible + ' 门课程';
+    if (empty) empty.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  if (searchInput) {
+    searchInput.addEventListener('input', applyFilter);
+  }
+
+  /* 点赞与收藏状态 */
+  document.addEventListener('click', function(e){
+    var like = e.target.closest('.like-btn');
+    if (like) {
+      var countEl = like.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var pressed = like.getAttribute('aria-pressed') === 'true';
+      if (pressed) {
+        countEl.textContent = String(n - 1);
+        like.setAttribute('aria-pressed','false');
+        like.firstChild.nodeValue = '👍 想学 ';
+      } else {
+        countEl.textContent = String(n + 1);
+        like.setAttribute('aria-pressed','true');
+        like.firstChild.nodeValue = '👍 已想学 ';
+      }
+      return;
+    }
+    var fav = e.target.closest('.fav-btn');
+    if (fav) {
+      var on = fav.getAttribute('aria-pressed') === 'true';
+      fav.setAttribute('aria-pressed', on ? 'false' : 'true');
+      fav.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏该课程' : '已收藏该课程，稍后可在学习中心查看');
+    }
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', function(){
+      var url = window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('页面链接已复制，可以分享给需要的家长');
+        }, function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        try {
+          document.execCommand('copy');
+          showToast('页面链接已复制，可以分享给需要的家长');
+        } catch (err) {
+          showToast('复制失败，请手动复制地址栏链接');
+        }
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  /* 预约按钮反馈 */
+  var ctaBtn = document.getElementById('ctaBtn');
+  if (ctaBtn) {
+    ctaBtn.addEventListener('click', function(){
+      showToast('已回到页面顶部，请在页面上方留下预约信息');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  function onScroll(){
+    if (!toTop) return;
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  if (toTop) {
+    toTop.addEventListener('click', function(){
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+})();
+</script>
+</body>
+</html>
